@@ -84,7 +84,7 @@ export function MobileHeader({ title, subtitle, content, route, labels, currentR
             >
               <div className={styles.panelHeader}>
                 <a href="/" className={styles.brand} onClick={closeMenu}>
-                  <img src="/images/bighead.svg" alt="" className={styles.avatar} />
+                  <img src="/images/avatar.jpg" alt="" className={styles.avatar} />
                   <span className={styles.brandText}>
                     <span className={styles.brandTitle}>{title}</span>
                     <span className={styles.brandSubtitle}>{subtitle}</span>

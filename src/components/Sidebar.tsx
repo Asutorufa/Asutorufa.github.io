@@ -309,7 +309,7 @@ function ProfileBody({ content, labels, compact = false }: { content: ContentMan
   return (
     <div className={clsx("text-center", compact ? "px-4 pb-5 pt-5" : "px-4 py-6")}>
       <a className={clsx(styles.avatarLink, "mx-auto block h-28 w-28 rounded-full")} href="/about/" aria-label={labels.about}>
-        <img src="/images/bighead.svg" alt="Asutorufa" className={clsx(styles.avatarImage, "h-28 w-28 rounded-full object-cover")} />
+        <img src="/images/avatar.jpg" alt="Asutorufa" className={clsx(styles.avatarImage, "h-28 w-28 rounded-full object-cover")} />
       </a>
       <div
         className={clsx(styles.statsGrid, "mt-6 grid grid-cols-3")}

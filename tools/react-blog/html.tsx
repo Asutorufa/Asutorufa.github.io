@@ -64,7 +64,7 @@ export function renderHtmlShell(options: { appHtml: string; assets: ClientAssets
             data-threat-feed="true"
           />
         ) : null}
-        <link rel="icon" type="image/svg+xml" href="/images/bighead.svg" />
+        <link rel="icon" type="image/jpeg" href="/images/avatar.jpg" />
         <script dangerouslySetInnerHTML={{ __html: canonicalHostRedirectScript(content.config.url) }} />
         <script dangerouslySetInnerHTML={{ __html: themeBootstrapScript() }} />
         {assets.styles.map((href) => (
