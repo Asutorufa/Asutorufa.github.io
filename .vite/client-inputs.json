@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "hash": "be3cea5ca1779e00d9df8a80265fefb7569f2513d8925f7d3e01e6eecbbddd2b",
+  "hash": "cb8df040abffce05cd6289cef57f070afa1900ef8d92c7f49c8f2febdf4dfc3e",
   "files": [
     {
       "path": "index.html",
@@ -100,7 +100,7 @@
     },
     {
       "path": "src/components/MobileHeader.tsx",
-      "hash": "553858711179ff0a33832873aa700bfc1ced7087b62b5882d6e623f81be8ed7d"
+      "hash": "051d24453d8bb64deb3de888e5fe27c6a095f3aaf386efaa630de9dad76e5d79"
     },
     {
       "path": "src/components/Pagination.module.css",
@@ -164,7 +164,7 @@
     },
     {
       "path": "src/components/Sidebar.tsx",
-      "hash": "189df7c1a956ff216edf6f1d4da9c90429b1c532befcda6779d7065af4716efd"
+      "hash": "b972d062ab190477ce24db55aa0d79016c852f02e7bffb670c903e75cc36f54b"
     },
     {
       "path": "src/components/SiteFooter.module.css",
