@@ -44,3 +44,5 @@ OpenSource Contribution History
 - [etcd-io/bbolt #988](https://github.com/etcd-io/bbolt/pull/988)
 - [coder/hnsw #11](https://github.com/coder/hnsw/pull/11)
 - [kubernetes-csi/csi-driver-iscsi #350](https://github.com/kubernetes-csi/csi-driver-iscsi/pull/350)
+- [ebitengine/purego #562](https://github.com/ebitengine/purego/pull/562)
+- [ebitengine/purego #563](https://github.com/ebitengine/purego/pull/563)
