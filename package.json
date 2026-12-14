@@ -9,9 +9,9 @@
     "analyze": "ANALYZE=true npm run react:build:full",
     "post:new": "node --import tsx tools/react-blog/new-post.ts",
     "prelint": "npm run react:generate",
-    "lint": "eslint src tools/react-blog vite.config.mts",
+    "lint": "oxlint src tools/react-blog vite.config.mts",
     "prelint:fix": "npm run react:generate",
-    "lint:fix": "eslint src tools/react-blog vite.config.mts --fix",
+    "lint:fix": "oxlint --fix src tools/react-blog vite.config.mts",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tools/react-blog/threats.test.ts",
     "prereact:dev": "npm run react:generate",
@@ -45,7 +45,6 @@
     "wouter": "^3.13.0"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.1",
     "@resvg/resvg-js": "^2.6.2",
     "@types/markdown-it": "^14.2.0",
@@ -54,12 +53,9 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "agent-browser": "^0.45.0",
-    "eslint": "^10.15.0",
-    "eslint-plugin-react-hooks": "^7.1.1",
-    "globals": "^17.14.0",
+    "oxlint": "^1.97.0",
     "prettier": "^3.10.1",
-    "rollup-plugin-visualizer": "^7.3.0",
-    "typescript-eslint": "^8.74.0"
+    "rollup-plugin-visualizer": "^7.3.0"
   },
   "allowScripts": {
     "esbuild@0.28.1": true
