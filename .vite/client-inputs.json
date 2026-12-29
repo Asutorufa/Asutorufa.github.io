@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "hash": "a3a57970acb2c292548a24704f55b386bedaf3283e7861a1670d0416da15d2ef",
+  "hash": "79a1b793ffea6a064e8a4ac316d383ba30307b001f93952fce0e6b5d9dbd6879",
   "files": [
     {
       "path": "index.html",
@@ -8,11 +8,11 @@
     },
     {
       "path": "package-lock.json",
-      "hash": "db6949208efd7840a2e3c87cc305b5e8c9d2dafab64166931aef4df5247cb77e"
+      "hash": "7b965e9193f00847b307b0f9e624f70d73bb012ab1099b0ab079117fc8b89fa7"
     },
     {
       "path": "package.json",
-      "hash": "b1dbd727e385e0428a8481e680d465fc96d2ca94acf9cd5c9657725aea67fc93"
+      "hash": "0c05b7fd8a52443f8b0d2eb45f8d355581ac76b9fb79eb701e7b3d62091933a5"
     },
     {
       "path": "src/animation/motion-presets.ts",
